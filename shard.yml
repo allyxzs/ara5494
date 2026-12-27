@@ -1,0 +1,7 @@
+name: ara5494
+version: 1.0.0
+description: ARA 5494 Curator Grandparents & Grandkids family agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
